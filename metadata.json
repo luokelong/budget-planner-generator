@@ -1,0 +1,8 @@
+{
+  "name": "Budget Planner Generator",
+  "description": "Customize monthly/weekly periods, categories, amounts & themes",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
